@@ -16,7 +16,7 @@ Upon submitting the form, the user will receive a confirmation email, letting th
 A requirement for any GOV.UK digital service is to follow the GDS front-end guidelines, and so we have used the [govuk-frontend](https://github.com/alphagov/govuk-frontend) assets to construct our UI. Furthermore, to support all user groups, no custom JavaScript is used to ensure full functionality in non-JavaScript environments.
 
 #### Identity Provider
-One of the key issues we faced during the build of the digital services which require physical signatures verify the individual completing the form. Furthermore, due to the nature of the services we working with (in the MOD), further action had to be taken to restrict members of the Protected Population from being able to complete an online claim, as these individuals are privy to highly sensitive information and are at risk of disclosing this. 
+One of the key issues we faced replacing forms which require physical signatures is to verify the individual completing the form. Furthermore, due to the nature of the services we working with (in the MOD), further action had to be taken to restrict members of the Protected Population from being able to complete an online claim, as these individuals are privy to highly sensitive information and are at risk of disclosing this. 
 
 Unfortunately, GOV.UK [Verify](https://www.gov.uk/government/publications/introducing-govuk-verify/introducing-govuk-verify) (managed Identity Provider) is no longer supporting new digital services, and so we are not able to use this service.
 
