@@ -1,4 +1,4 @@
-This repository is home to the digitising of MOD Veterans paper forms.
+This repository is home to the initiative to digitise the numerous MOD Veterans paper forms.
 
 Included in this repo are proposed digital solutions for:
 * Armed Forces Compensation Scheme (AFCS)
