@@ -14,6 +14,7 @@ Included in this repo are proposed solutions for:
 - **Redis Cache** - to store the user's progress through the service
 - **Notify** - GOV.UK's managed email service, which is used to trigger email communications to the user submitting their claims, and also to a MOD managed inbox
 - **GOV.UK Design System** - for all UI components
+- **Jenkins** - for continuous deployment
 
 ### Deployment
 This application is containerised using Docker, and is currently hosted in the GOV.UK PAAS [here](https://mod-veterans-digital-project-dev-docker.london.cloudapps.digital/?form=Afcs).
