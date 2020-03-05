@@ -4,7 +4,7 @@ Included in this repo are proposed digital solutions for:
 * Armed Forces Compensation Scheme (AFCS)
 * Armed Forces Independence Payment (AFIP)
 
-These solutions have been built from the prototypes in this [prototypes repository](https://github.com/mod-veterans/digital-service-prototypes) - belonging to the wider project team.
+These solutions have been built from the prototypes in this [repository](https://github.com/mod-veterans/digital-service-prototypes) - belonging to the wider project team.
 
 Please use the links on the right-hand side to learn more about this project.
 <br/>
