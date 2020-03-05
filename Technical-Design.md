@@ -16,8 +16,6 @@ Instead, the following solution has been proposed (but not built yet):
 ![Approval Diagram](https://raw.githubusercontent.com/mod-veterans/digital-service-web-app/master/Documentation/approval_flow.png)
 <br/>
 <br/>
-
-
 #### Redis Cache
 Redis is used to store the user's progress during the completion of the digital form. The lifespan of this cache is configurable, and is currently set to 15 days.
 
