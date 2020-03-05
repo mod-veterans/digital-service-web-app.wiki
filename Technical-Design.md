@@ -1,5 +1,5 @@
 ## App Overview
-This repository contains a .NET Core 3.1 MVC Web Application which provides a reusable framework for creating GDS approved digital services. 
+This repository contains a .NET Core 3.1 MVC Web Application which provides a reusable framework for creating GDS approved digital form services. 
 
 Included in this repo are proposed solutions for:
 * Armed Forces Compensation Scheme (AFCS)
