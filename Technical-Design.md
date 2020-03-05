@@ -13,12 +13,12 @@ This repository contains a .NET Core 3.1 MVC Web Application which provides a re
 Upon submitting the form, the user will receive a confirmation email, letting them know that the MOD have received their request and provide them with a reference number that they can use if they have any queries. A separate email will also be sent to an MOD managed inbox, containing all the contents of the submitted online form. This will then be used as the primary record to facilitate the user’s claim.
 
 #### GOV.UK Design System
-A requirement for any GOV.UK digital service is to follow the GDS front-end guidelines, and so we have used the [govuk-frontend](https://github.com/alphagov/govuk-frontend) assets to construct our UI. Furthermore, to support all user groups, no custom JavaScript is used to ensure full functionality in non-JavaScript environments.
+A requirement for any GOV.UK digital service is to follow the GDS front-end guidelines, and so we have used the [govuk-frontend](https://github.com/alphagov/govuk-frontend) assets to build our UI. Furthermore, to support all user groups, no custom JavaScript is used to ensure full functionality in non-JavaScript environments.
 
 #### Identity Provider
-One of the key issues we faced replacing forms which require physical signatures is to verify the individual completing the form. Furthermore, due to the nature of the services we working with (in the MOD), further action had to be taken to restrict members of the Protected Population from being able to complete an online claim, as these individuals are privy to highly sensitive information and are at risk of disclosing this. 
+One of the key issues we face replacing forms which require physical signatures is to verify the individual completing the form. Furthermore, due to the nature of the services we are working with in the MOD, further action has to be taken to restrict members of the Protected Population from being able to complete an online claim, as these individuals are privy to highly sensitive information and are at risk of disclosing this. 
 
-Unfortunately, GOV.UK [Verify](https://www.gov.uk/government/publications/introducing-govuk-verify/introducing-govuk-verify) (managed Identity Provider) is no longer supporting new digital services, and so we are not able to use this service.
+Unfortunately, GOV.UK [Verify](https://www.gov.uk/government/publications/introducing-govuk-verify/introducing-govuk-verify) (managed Identity Provider) is not supporting new digital services, and so we are not able to use this identity provider.
 
 **Instead, the following solution has been proposed:** Before being granted access to the service, a user must initially complete a very short digital form requesting some key information which the MOD Veterans team can use to identify the individual and determine whether the individual is a member of the Special Forces community. Once this decision has been reached, the MOD team will be able to Approve/Reject this request through a simple admin interface, and the user will receive an email explaining the action that was taken.
 
