@@ -10,11 +10,12 @@ One of the key issues we faced during the build of the digital services which re
 
 Unfortunately, GOV.UK Verify (managed Identity Provider) is no longer supporting new digital services, and so we are not able to use this service.
 
-Instead, the following solution has been proposed (but not built yet):
+**Instead, the following solution has been proposed:** Before being granted access to the service, a user must initially complete a very short digital form requesting some key information which the MOD Veterans team can use to identify the individual and determine whether the individual is a member of the Special Forces community. Once this decision has been reached, the MOD team will be able to Approve/Reject this request through a simple admin interface, and the user will receive an email explaining the action that was taken.
+
+Below is the process flow for this:
 <br/>
 <br/>
 ![Approval Diagram](https://raw.githubusercontent.com/mod-veterans/digital-service-web-app/master/Documentation/approval_flow.png)
-<br/>
 <br/>
 #### Redis Cache
 Redis is used to store the user's progress during the completion of the digital form. The lifespan of this cache is configurable, and is currently set to 15 days.
