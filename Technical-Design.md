@@ -6,7 +6,7 @@
 This repository contains a .NET Core 3.1 MVC Web Application which provides a reusable framework for creating complex digital forms in a configurable way. .NET Core is open-source highly performant and free, and has a huge community backing it.
 
 #### Redis Cache
-Redis is used to store the user's progress during the completion of the digital form. The lifespan of this cache is configurable, and is currently set to 15 days.
+[Redis](https://docs.cloud.service.gov.uk/deploying_services/redis/) is used to store the user's progress during the completion of the digital form. The lifespan of this cache is configurable, and is currently set to 15 days.
 
 #### Notify
 [Notify](https://www.notifications.service.gov.uk/) is a Gov.UK managed Email Provider, which we have integrated with our service to trigger the emails once the user submits the form. Sending emails through Notify is free, and we are able to create branded email templates using the Notify back-office.
@@ -28,9 +28,9 @@ Below is the process flow for this:
 ![Approval Diagram](https://raw.githubusercontent.com/mod-veterans/digital-service-web-app/master/Documentation/approval_flow.png)
 <br/>
 #### Cypress
-Cypress is used for end-to-end testing of UI components and behaviour
+[Cypress](https://www.cypress.io/) is used for end-to-end testing of UI components and behaviour
 
 ### Deployment
-This application is containerised using Docker, and is currently hosted in the GOV.UK PAAS [here](https://mod-veterans-digital-project-dev-docker.london.cloudapps.digital/?form=Afcs).
+This application is containerised using Docker, and is currently hosted in the [GOV.UK PAAS](https://www.cloud.service.gov.uk/) [here](https://mod-veterans-digital-project-dev-docker.london.cloudapps.digital/?form=Afcs).
 
 During development a Jenkins pipeline was configured to facilitate continuous deployment, more information can be found here.
